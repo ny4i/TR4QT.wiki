@@ -7,8 +7,10 @@
 1. Download `TR4QT-macOS.dmg` from the latest release
 2. Open the DMG file
 3. Drag `tr4qt.app` to your Applications folder
-4. First launch: Right-click the app and select "Open" (bypasses Gatekeeper)
-5. Click "Open" when prompted about unverified developer
+4. First launch: Right-click the app and select "Open" 
+5. Gatekeeper will give you an error talking about Malware. You can ignore that in this case. 
+5. Open Settings...Go to Privacy & Security. Scroll down to the error about tr4wt and click open anyway. You will have to enter your password so the mac approves this. The password is for your OS, not the TR4QT program.
+7. Now you should be able to run it.
 
 **Note**: TR4QT is not code-signed, so you must use "Open" from right-click menu on first launch.
 
