@@ -8,6 +8,6 @@ Left to itself, the AI tends to create huge “god classes” and single giant m
 This is still very much a work in progress. If you use TR4QT for a serious contest effort today, you should do so with full awareness of the risks. ADIF and Cabrillo export are still under active development, as is CW keying support, so expect rough edges.
 You can explore and run TR4QT on multiple platforms: macOS, Windows, Linux (at least Ubuntu), and Raspberry Pi. Radio control is network‑based, with direct support for Icom rigs (so far tested with the IC‑9700 and IC‑7610), and Hamlib support for a wide range of other radios. 
 
-Check the [changeslog.md](https://github.com/ny4i/TR4QT/blob/master/CHANGELOG.md) file for details on what has been added recently, and be sure to read the main [README.md](https://github.com/ny4i/TR4QT/blob/master/README.md) in the repository.
+Check the [CNANGELOG.md](https://github.com/ny4i/TR4QT/blob/master/CHANGELOG.md) file for details on what has been added recently, and be sure to read the main [README.md](https://github.com/ny4i/TR4QT/blob/master/README.md) in the repository.
 
 This project is also a vehicle for learning more about AI‑assisted “vibe coding” and GitHub Actions for automated builds in a continuous integration (CI) pipeline. If I can help move TR into a modern language and architecture along the way, so much the better. Work on TR4W continues in parallel; the AI has contributed there as well, though not all changes have been merged to  main  yet.
