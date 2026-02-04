@@ -1,5 +1,5 @@
 Welcome to the TR4QT wiki!
-TR4QT is an experiment built on a long lineage of contest logging software. TR4W (an open source project on GitHub) stands on the shoulders of [TR4W](url), and TR4QT continues that evolution in a modern, cross‑platform Qt/C++ application.
+TR4QT is an experiment built on a long lineage of contest logging software. TR4W (an open source project on GitHub) stands on the shoulders of [TR4W](https://github.com/n4af/TR4W), and TR4QT continues that evolution in a modern, cross‑platform Qt/C++ application.
 
 Over Christmas 2025, inspired by Mike AI5QK’s work using AI tools to generate cross‑platform Qt/C++ code to control the Elecraft K4, I started porting TR4W to TR4QT. The goal is to re‑implement many of the features of TR4W (and TRLOG before it) purely by crafting careful prompts and iterating between an AI coding agent and my own 40 years of software development experience. The AI does not produce good code on its own; that’s simply the reality of today’s coding agents. However, when you enforce clear architectural principles, strict design constraints, and a strong testing discipline, the resulting code becomes surprisingly good and well structured.
 
